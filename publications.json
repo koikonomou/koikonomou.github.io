@@ -2,7 +2,7 @@
  "source": "https://openalex.org/authors/a5041627686",
  "stats": {
   "works": 20,
-  "citations": 171,
+  "citations": 170,
   "h_index": 7
  },
  "works": [
@@ -330,7 +330,7 @@
    ],
    "url": "https://doi.org/10.1007/978-3-030-34995-0_17",
    "doi": "10.1007/978-3-030-34995-0_17",
-   "citations": 13
+   "citations": 12
   }
  ]
 }
