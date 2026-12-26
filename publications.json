@@ -2,7 +2,7 @@
  "source": "https://openalex.org/authors/a5041627686",
  "stats": {
   "works": 20,
-  "citations": 173,
+  "citations": 174,
   "h_index": 7
  },
  "works": [
@@ -261,7 +261,7 @@
    ],
    "url": "https://doi.org/10.1109/tmrb.2023.3261342",
    "doi": "10.1109/tmrb.2023.3261342",
-   "citations": 36
+   "citations": 37
   },
   {
    "title": "A Hybrid Spiking Neural Network Reinforcement Learning Agent for Energy-Efficient Object Manipulation",
