@@ -2,7 +2,7 @@
  "source": "https://openalex.org/authors/a5041627686",
  "stats": {
   "works": 20,
-  "citations": 174,
+  "citations": 175,
   "h_index": 7
  },
  "works": [
@@ -314,7 +314,7 @@
    ],
    "url": "https://doi.org/10.1109/ist55454.2022.9827760",
    "doi": "10.1109/ist55454.2022.9827760",
-   "citations": 16
+   "citations": 17
   },
   {
    "title": "Improving Traversability Estimation Through Autonomous Robot Experimentation",
