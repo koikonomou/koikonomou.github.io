@@ -2,8 +2,8 @@
  "source": "https://openalex.org/authors/a5041627686",
  "stats": {
   "works": 20,
-  "citations": 175,
-  "h_index": 7
+  "citations": 185,
+  "h_index": 8
  },
  "works": [
   {
@@ -116,7 +116,7 @@
    ],
    "url": "https://doi.org/10.1109/tcds.2025.3642931",
    "doi": "10.1109/tcds.2025.3642931",
-   "citations": 3
+   "citations": 4
   },
   {
    "title": "3D Spiking Convolutional Networks for Robust Human Activity Recognition in AV Cabins",
@@ -169,7 +169,7 @@
    ],
    "url": "https://doi.org/10.48550/arxiv.2411.14147",
    "doi": "10.48550/arxiv.2411.14147",
-   "citations": 0
+   "citations": 1
   },
   {
    "title": "Semantic-based visual vocabulary for loop closure detection",
@@ -187,7 +187,7 @@
    ],
    "url": "https://doi.org/10.1109/ist59124.2023.10355694",
    "doi": "10.1109/ist59124.2023.10355694",
-   "citations": 7
+   "citations": 8
   },
   {
    "title": "Navigation with Care: The ASPiDA Assistive Robot",
@@ -205,7 +205,7 @@
    ],
    "url": "https://doi.org/10.1109/cnna60945.2023.10652808",
    "doi": "10.1109/cnna60945.2023.10652808",
-   "citations": 1
+   "citations": 2
   },
   {
    "title": "A Bio-Inspired Elderly Action Recognition System for Ambient Assisted Living",
@@ -222,7 +222,7 @@
    ],
    "url": "https://doi.org/10.1109/cnna60945.2023.10652802",
    "doi": "10.1109/cnna60945.2023.10652802",
-   "citations": 3
+   "citations": 4
   },
   {
    "title": "A Hybrid Reinforcement Learning Approach With a Spiking Actor Network for Efficient Robotic Arm Target Reaching",
@@ -238,7 +238,7 @@
    ],
    "url": "https://doi.org/10.1109/lra.2023.3264836",
    "doi": "10.1109/lra.2023.3264836",
-   "citations": 47
+   "citations": 48
   },
   {
    "title": "A Survey on Technical Challenges of Assistive Robotics for Elder People in Domestic Environments: The ASPiDA Concept",
@@ -261,7 +261,7 @@
    ],
    "url": "https://doi.org/10.1109/tmrb.2023.3261342",
    "doi": "10.1109/tmrb.2023.3261342",
-   "citations": 37
+   "citations": 39
   },
   {
    "title": "A Hybrid Spiking Neural Network Reinforcement Learning Agent for Energy-Efficient Object Manipulation",
@@ -277,7 +277,7 @@
    ],
    "url": "https://doi.org/10.3390/machines11020162",
    "doi": "10.3390/machines11020162",
-   "citations": 23
+   "citations": 24
   },
   {
    "title": "A Framework for Active Vision-Based Robot Planning using Spiking Neural Networks",
@@ -293,7 +293,7 @@
    ],
    "url": "https://doi.org/10.1109/med54222.2022.9837132",
    "doi": "10.1109/med54222.2022.9837132",
-   "citations": 10
+   "citations": 11
   },
   {
    "title": "Joint-Aware Action Recognition for Ambient Assisted Living",
